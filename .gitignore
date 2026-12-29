@@ -1,1 +1,50 @@
-v2027_master_core
+# Separate Git-synced Overleaf thesis repository (never track in outer repo)
+/v2027_master_core/
+
+# Sensitive empirical / Sikt-regulated data
+# Never commit raw interviews, audio/video recordings, linkage keys, or signed consent forms
+private/
+**/raw/
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.mp4
+*.mov
+*koblingsnokkel*
+*koblingsnøkkel*
+*unredacted*
+*signert*
+*signed*
+*pii*
+
+# Local scratch and temporary LaTeX build artifacts
+scratch/
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+
+# Python and tooling artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
